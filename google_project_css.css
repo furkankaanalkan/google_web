@@ -10,3 +10,24 @@
 #lor{
     text-align: center;
 }
+
+.buton{
+    display: flex; 
+    gap: 40px;
+    margin-left: 600;
+    margin-right: 600;
+    padding-top: 50px;
+    width: 500px;
+    height: 40px;
+
+}
+
+#search-bar{
+    width: 720px;
+    height: 50px;
+    margin-top: 50px;
+    margin-left: 400;
+    border: 3px solid ;
+    border-radius: 20px;
+    box-shadow: 0 0 8px rgba(175, 76, 130, 0.2);
+}

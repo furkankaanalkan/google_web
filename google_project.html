@@ -2,14 +2,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Google.com</title>
+    <title>Fake_Google</title>
     <link rel='stylesheet' href="google_project_css.css"> 
 </head>
 
 
 <body>
     <img id='resim'  src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_2015_logo.svg" alt="Google" >
-    
+ 
+
+    <form action="https://www.google.com/search" method="get">
+        <input type="text" id="search-bar" name="q">
+
+        <div class="buton">
+            <input type="submit" value="Google Search">
+        
+            <input type="submit" value="I'm feeling lucky" name="btnI">
+
+            <input type="submit" formaction="https://www.google.com/search" name="tbm" value="isch" style="display:none;" id="img-submit">
+            <button type="submit" formaction="https://www.google.com/search" name="tbm" value="isch">Images</button>
+        </div>
+
+    </form>
 
 
 
