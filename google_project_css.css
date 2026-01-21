@@ -1,0 +1,12 @@
+#resim {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 13%;
+    width: 500px;
+    height: auto;
+}
+
+#lor{
+    text-align: center;
+}
